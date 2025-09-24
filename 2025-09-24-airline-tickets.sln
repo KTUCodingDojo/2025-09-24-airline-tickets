@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AirfareCalculator", "AirfareCalculator\AirfareCalculator.csproj", "{1B490AD1-0DB1-44F3-BD56-A1E86B73A305}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AirfareCalculator.Tests", "AirfareCalculator.Tests\AirfareCalculator.Tests.csproj", "{1286645D-0B86-47F4-9763-80AE55D49E18}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1B490AD1-0DB1-44F3-BD56-A1E86B73A305}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B490AD1-0DB1-44F3-BD56-A1E86B73A305}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B490AD1-0DB1-44F3-BD56-A1E86B73A305}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B490AD1-0DB1-44F3-BD56-A1E86B73A305}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1286645D-0B86-47F4-9763-80AE55D49E18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1286645D-0B86-47F4-9763-80AE55D49E18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1286645D-0B86-47F4-9763-80AE55D49E18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1286645D-0B86-47F4-9763-80AE55D49E18}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D2850D50-9684-43F4-AD9F-57790A7BAC45}
+	EndGlobalSection
+EndGlobal
